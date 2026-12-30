@@ -5,6 +5,7 @@
 Sou formado em Análise e Desenvolvimento de Sistemas. Já trabalhei com atendimento, suporte técnico e automação de processos, e hoje uso essa experiência para criar sistemas que resolvem problemas do dia a dia de quem atende, vende e organiza.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/pedro-cris%C3%B3stomo-190191326)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0F766E?style=flat-square)](https://portfolio-pedro-crisostomo.vercel.app)
 [![E-mail](https://img.shields.io/badge/E--mail-1F3A5F?style=flat-square)](mailto:devpedrocrisostomo@gmail.com)
 
 ## Projetos
